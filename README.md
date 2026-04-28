@@ -18,7 +18,7 @@ This is achieved in three stages:
 |-------|--------|---------|
 | 1 | **SFT** (Supervised Fine-Tuning) | Teach chain-of-thought reasoning by imitating gold solutions |
 | 2 | **DPO** (Direct Preference Optimization) | Align the model to prefer correct over incorrect reasoning |
-| 3 | **GRPO** (Group Relative Policy Optimization) | *(Optional)* Reinforce correct answers using group-relative rewards |
+| 3 | **GRPO** (Group Relative Policy Optimization) |  Reinforce correct answers using group-relative rewards |
 
 ---
 
