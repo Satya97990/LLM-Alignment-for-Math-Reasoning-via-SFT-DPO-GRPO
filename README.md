@@ -2,7 +2,8 @@
 
 This project fine-tunes a compact language model (~82M parameters) to solve grade-school math word problems step-by-step, using a progression of alignment techniques: **Supervised Fine-Tuning (SFT)**, **Direct Preference Optimization (DPO)**, and optionally **Group Relative Policy Optimization (GRPO)**.
 
-> **Course**: DS-207 — Introduction to NLP,  RL Methods for NLP  
+> **Course**: DS 207: Introduction to NLP (RL Methods for NLP)  
+> **Instructor**: Prof. Danish Pruthi  
 > **Institution**: Indian Institute of Science (IISc), Bengaluru  
 > **Author**: Satyajeet Kumar 
 
